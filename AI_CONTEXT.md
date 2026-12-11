@@ -1,3 +1,8 @@
+---
+description: AI ツール向けの共通コンテキスト。python-matplotlib-extension（editable な PDF・PNG・SVG・OLE の安全な保存・復元と、軸フォーマッティング・LaTeX ラベルを提供する matplotlib 拡張）の概要、憲章の適用、データのみを読む安全性の規約、AI ツールの担当、禁止事項を定める。
+read_when: セッション開始時、editable ファイルの保存・読込や PowerPoint bridge を変更する前、およびプロジェクト固有のルールを確認・追記するとき。
+---
+
 # AI_CONTEXT.md
 
 ## Project Overview
