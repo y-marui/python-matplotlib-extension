@@ -1,3 +1,8 @@
+---
+description: editable figure 形式（format version 1・figure schema version 3）の正本仕様。canonical package の構造、復元モデル、PDF・PNG・SVG・OLE への埋め込み、リソース上限、信頼境界と未対応オブジェクト、legacy .plt.pdf の扱い、互換性規則を定める。
+read_when: editable ファイルの保存・読込・形式バージョンを変更するとき、または信頼境界・セキュリティ上の保証を確認するとき。
+---
+
 # Editable Figure Format
 
 ## Status
