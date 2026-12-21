@@ -1688,11 +1688,11 @@ wheels = [
 
 [[package]]
 name = "types-olefile"
-version = "0.47.0.20260508"
+version = "0.47.0.20261216"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/86/c6/7efcaba079309d7f29a238f1ffbe810c4952f9e0303aa9353b80e74ec1c9/types_olefile-0.47.0.20260508.tar.gz", hash = "sha256:02131a421b0e90d3ca61770c89c0d7ea2095a13560a87e7add26a42c10ab7a0e", size = 9089, upload-time = "2026-05-08T04:48:05.447Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/2b/cafa4855ea29fd19951a4734e87a597a7503faa1835b3495ca0a7ce7f395/types_olefile-0.47.0.20261216.tar.gz", hash = "sha256:37f6dfd7034ff01f62be588e62c0bd863a2193e524726d61f21a8b333f281c0d", size = 9311, upload-time = "2026-12-16T12:57:30.811Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f4/a3/1811204ac3b74f42863f8de0635d0e3663502d24f66b7f6d5f44c09e4934/types_olefile-0.47.0.20260508-py3-none-any.whl", hash = "sha256:d9d799fe07e5c8afcfcfc7437737a4d78beff9eccb712c96a61231ac1bdc1c3e", size = 9494, upload-time = "2026-05-08T04:48:04.294Z" },
+    { url = "https://files.pythonhosted.org/packages/93/9b/a778de2814d622c295708afb90cbc2410b86744ae80c84d70401730c5d8e/types_olefile-0.47.0.20261216-py3-none-any.whl", hash = "sha256:45fb8d0d85aca22004ad36dd33486b1e4fe8be4d21e132b9e1ed3627041601f7", size = 9569, upload-time = "2026-12-16T12:57:30.005Z" },
 ]
 
 [[package]]
